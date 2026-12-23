@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+*.log
+
+# FastAPI / backend
+backend/.venv/
+backend/static/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
