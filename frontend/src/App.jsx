@@ -40,11 +40,6 @@ export default function App() {
         {activeTab === "aes" && <AESPaddingOracle />}
         {activeTab === "dh" && <DHWeakKeys />}
       </main>
-
-      <footer>
-        Учебный проект &nbsp;·&nbsp; Python (pycryptodome) + FastAPI + React +
-        Vite &nbsp;·&nbsp; 2026
-      </footer>
     </div>
   );
 }
