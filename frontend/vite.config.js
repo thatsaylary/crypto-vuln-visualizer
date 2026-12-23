@@ -5,6 +5,6 @@ export default defineConfig({
   plugins: [react()],
   base: "/crypto-vuln-visualizer/",
   build: {
-    outDir: "docs",
+    outDir: "../docs",
   },
 });
